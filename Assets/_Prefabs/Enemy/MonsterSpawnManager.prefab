@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2147000000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2147000001}
+  - component: {fileID: 2147000002}
+  - component: {fileID: 2147000003}
+  m_Layer: 0
+  m_Name: MonsterSpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2147000001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2147000000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2147000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2147000000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a79cf2d919449a94684c0eaa611e4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  blockedLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  spawnClearanceRadius: 0.45
+  minDistanceFromPlayer: 3
+  playerTag: Player
+  maxAttempts: 128
+  rejectBlockedByAnyCollider: 1
+  requirePlayerPhysicsReachability: 1
+  usePlayerColliderFootprint: 1
+  playerFootprintPadding: 0.05
+--- !u!114 &2147000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2147000000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec87762c278443e88f2c0ab3cc0807f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  slimePrefab: {fileID: 2041141581564194494, guid: dd72f8aab2a5e7b4e921ec1664af177d, type: 3}
+  navigationSurface: {fileID: 2147000002}
+  spawnParent: {fileID: 2147000001}
+  monsterSpawns:
+  - disabled: 0
+    monsterPrefab: {fileID: 2041141581564194494, guid: dd72f8aab2a5e7b4e921ec1664af177d, type: 3}
+    minCount: 3
+    maxCount: 5
+  - disabled: 1
+    monsterPrefab: {fileID: 2041141581564194494, guid: aa2ca25f0aa14328afbbbf3f41824c89, type: 3}
+    minCount: 1
+    maxCount: 1
+  - disabled: 1
+    monsterPrefab: {fileID: 2041141581564194494, guid: 174ef2366bf544809b572659f4dc72bb, type: 3}
+    minCount: 1
+    maxCount: 1
+  minSlimes: 4
+  maxSlimes: 8
+  minDistanceBetweenMonsters: 1.2
+  attemptsPerMonster: 24

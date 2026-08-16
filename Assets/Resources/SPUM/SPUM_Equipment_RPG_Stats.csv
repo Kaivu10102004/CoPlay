@@ -1,0 +1,34 @@
+id,item_id,display_name,source_name,type,max_health,shield,attack,resistance_percent,move_speed_percent,life_steal_percent,rarity,resource_path
+1,AtlasStoneSandals,Atlas Stone Sandals,AtlasStoneSandals,Pant,70,15,0,7%,17%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/AtlasStoneSandals
+2,BrownRangerBoots,Brown Ranger Boots,BrownRangerBoots,Pant,45,35,0,3%,26%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/BrownRangerBoots
+3,CrimsonRogueBoots,Crimson Rogue Boots,CrimsonRogueBoots,Pant,30,0,0,0%,36%,3%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/CrimsonRogueBoots
+4,CrimsonWarSandals,Crimson War Sandals,CrimsonWarSandals,Pant,45,35,0,3%,26%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/CrimsonWarSandals
+5,OlympianSkyBoots,Olympian Sky Boots,OlympianSkyBoots,Pant,30,0,0,0%,36%,3%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/OlympianSkyBoots
+6,StarryNightBoots,Starry Night Boots,StarryNightBoots,Pant,45,35,0,3%,26%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/StarryNightBoots
+7,StuddedLeatherBoots,Studded Leather Boots,StuddedLeatherBoots,Pant,70,15,0,7%,17%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/StuddedLeatherBoots
+8,WornLeatherBoots,Worn Leather Boots,WornLeatherBoots,Pant,30,0,0,0%,36%,3%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/WornLeatherBoots
+9,ZeusStormSandals,Zeus Storm Sandals,ZeusStormSandals,Pant,70,15,0,7%,17%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/ZeusStormSandals
+10,ZeusThunderBoots,Zeus Thunder Boots,ZeusThunderBoots,Pant,70,15,0,7%,17%,0%,Khá,SPUM/SPUM_Sprites/Items/3_Pant/ZeusThunderBoots
+11,IronGuardHelm,Iron Guard Helm,IronGuardHelm,Helmet,40,40,0,2%,0%,0%,Thường,SPUM/SPUM_Sprites/Items/4_Helmet/IronGuardHelm
+12,KnightCaptainHelm,Knight Captain Helm,KnightCaptainHelm,Helmet,40,10,0,8%,0%,0%,Thường,SPUM/SPUM_Sprites/Items/4_Helmet/KnightCaptainHelm
+13,LeatherScoutHelm,Leather Scout Helm,LeatherScoutHelm,Helmet,100,10,0,2%,0%,0%,Thường,SPUM/SPUM_Sprites/Items/4_Helmet/LeatherScoutHelm
+14,BoneArmor,Bone Armor,BoneArmor,Armor,115,0,20,7%,12%,0%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/BoneArmor
+15,BrownLeatherArmor,Brown Leather Armor,BrownLeatherArmor,Armor,145,0,5,12%,0%,9%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/BrownLeatherArmor
+16,ChangeArmor,Change Armor,ChangeArmor,Armor,220,0,0,22%,-5%,0%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/ChangeArmor
+17,GrayGuardArmor,Gray Guard Armor,GrayGuardArmor,Armor,145,0,5,12%,0%,9%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/GrayGuardArmor
+18,LeatherVestArmor,Leather Vest Armor,LeatherVestArmor,Armor,145,0,5,12%,0%,9%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/LeatherVestArmor
+19,PurpleClothArmor,Purple Cloth Armor,PurpleClothArmor,Armor,115,0,20,7%,12%,0%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/PurpleClothArmor
+20,TanPlateArmor,Tan Plate Armor,TanPlateArmor,Armor,115,0,20,7%,12%,0%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/TanPlateArmor
+21,TravelerArmor,Traveler Armor,TravelerArmor,Armor,220,0,0,22%,-5%,0%,Khá,SPUM/SPUM_Sprites/Items/5_Armor/TravelerArmor
+22,AzureOrbBow,Azure Orb Bow,AzureOrbBow,Weapon,0,0,60,0%,14%,0%,Khá,SPUM/SPUM_Sprites/Items/6_Weapons/AzureOrbBow
+23,CopperEyeBow,Copper Eye Bow,CopperEyeBow,Weapon,0,0,60,0%,14%,0%,Khá,SPUM/SPUM_Sprites/Items/6_Weapons/CopperEyeBow
+24,IronAdventurerSword,Iron Adventurer Sword,IronAdventurerSword,Weapon,10,0,35,0%,5%,10%,Thường,SPUM/SPUM_Sprites/Items/6_Weapons/IronAdventurerSword
+25,NoviceMagicWard,Novice Magic Ward,NoviceMagicWard,Weapon,30,45,20,8%,0%,4%,Thường,SPUM/SPUM_Sprites/Items/6_Weapons/NoviceMagicWard
+26,OakRoundShield,Oak Round Shield,OakRoundShield,Weapon,50,80,10,12%,-10%,0%,Thường,SPUM/SPUM_Sprites/Items/6_Weapons/OakRoundShield
+27,PurpleHookBlade,Purple Hook Blade,PurpleHookBlade,Weapon,5,0,65,0%,6%,12%,Khá,SPUM/SPUM_Sprites/Items/6_Weapons/PurpleHookBlade
+28,RamHornWand,Ram Horn Wand,RamHornWand,Weapon,0,0,55,0%,6%,20%,Khá,SPUM/SPUM_Sprites/Items/6_Weapons/RamHornWand
+29,RustedBattleAxe,Rusted Battle Axe,RustedBattleAxe,Weapon,20,0,55,0%,-5%,0%,Thường,SPUM/SPUM_Sprites/Items/6_Weapons/RustedBattleAxe
+30,TowerShield,Tower Shield,TowerShield,Weapon,70,115,15,17%,-10%,0%,Khá,SPUM/SPUM_Sprites/Items/6_Weapons/TowerShield
+31,TrainingShortbow,Training Shortbow,TrainingShortbow,Weapon,0,0,40,0%,10%,0%,Thường,SPUM/SPUM_Sprites/Items/6_Weapons/TrainingShortbow
+32,RangerBowHarness,Ranger Bow Harness,RangerBowHarness,Back,0,0,15,0%,12%,0%,Thường,SPUM/SPUM_Sprites/Items/7_Back/RangerBowHarness
+33,TravelerBackMantle,Traveler Back Mantle,TravelerBackMantle,Back,0,0,15,0%,12%,0%,Thường,SPUM/SPUM_Sprites/Items/7_Back/TravelerBackMantle

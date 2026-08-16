@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc7f4f89150e13f4d92da78dcb0dbe5b, type: 3}
+  m_Name: RangerBowHarness
+  m_EditorClassIdentifier: 
+  itemId: RangerBowHarness
+  displayName: Ranger Bow Harness
+  slotType: 4
+  statModifierSet: {fileID: 11400000, guid: 8d708b2025f32840ca6d34dd6d942104, type: 2}
+  visualSprite: {fileID: 21300000, guid: 8eb28f02267854f7d982b59fd3176e2c, type: 3}

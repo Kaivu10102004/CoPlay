@@ -1,0 +1,31 @@
+Hướng dẫn nhanh PUN2 (CoPlay-Studio-Nexus)
+==========================================
+
+1) App Id Photon
+   - Vào Photon Dashboard, tạo ứng dụng loại Realtime / PUN.
+   - Copy App Id, mở trong Unity:
+     Assets/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings
+   - Dán vào ô App Id Realtime / PUN (trong Inspector tương ứng với PUN).
+
+2) Scene chơi
+   - Tạo GameObject trống (hoặc dùng object có sẵn), Add Component: PunConnectionBootstrap.
+   - Không cần UI Canvas: bật "Show Runtime Debug Hud" để có ô nhỏ góc màn hình (nút Kết nối / Ngắt).
+     Hoặc để connectOnStart = true thì vào Play là tự kết nối, không cần bấm gì.
+   - Có thể chỉnh Room Name, Game Version theo ý bạn.
+   - playerPrefabResourcePath mặc định: SPUM/SPUM_Units/Unit3
+     (đường dẫn phải nằm trong thư mục Resources, không ghi .prefab).
+
+3) Tránh trùng nhân vật
+   - Nếu chỉ spawn qua mạng: xóa hoặc tắt bản Unit3 đặt sẵn trong scene
+     (nếu không sẽ vừa có nhân vật local vừa có bản PhotonNetwork.Instantiate).
+
+4) Test 2 người chơi
+   - Chạy hai client (Build + Editor, hoặc hai bản build).
+   - Cùng vào một room (JoinOrCreateRoom), mỗi client spawn một Unit3.
+   - Chỉ bản IsMine đọc input và MovePosition; bản khác do PhotonRigidbody2DView đồng bộ.
+
+5) Nhân vật gắn UI (Canvas)
+   - Gán Spawn Parent trên PunConnectionBootstrap vào transform con của Canvas
+     (ví dụ Content) để prefab spawn ra đúng parent hierarchy.
+
+Tùy chọn: bỏ tick connectOnStart, rồi gọi PunConnectionBootstrap.TryConnect() từ nút UI (ví dụ "Chơi online").

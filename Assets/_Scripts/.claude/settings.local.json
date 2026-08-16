@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/COPLAY/Nexus/Assets/Animations/Monster/Slime/Slime_1/hurt/**)",
+      "Read(//e/COPLAY/Nexus/Assets/Animations/Monster/Slime/Slime_1/death/**)",
+      "Bash(Get-ChildItem \"E:\\\\COPLAY\\\\Nexus\\\\Assets\\\\Tilemap\\\\\" -Recurse 2>&1 | Select-Object FullName | head -30)"
+    ]
+  }
+}

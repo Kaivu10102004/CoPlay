@@ -1,0 +1,1409 @@
+fileFormatVersion: 2
+guid: d8da066f5e97e4f328345aed6ab75ca3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7986237857819350720
+    second: Demon2_Attack_without_shadow_0
+  - first:
+      213: -3605621667894625222
+    second: Demon2_Attack_without_shadow_1
+  - first:
+      213: -5879605649221145882
+    second: Demon2_Attack_without_shadow_2
+  - first:
+      213: -8916525499037543115
+    second: Demon2_Attack_without_shadow_3
+  - first:
+      213: 7204162861898743681
+    second: Demon2_Attack_without_shadow_4
+  - first:
+      213: -71207629145625753
+    second: Demon2_Attack_without_shadow_5
+  - first:
+      213: 2328032638461586799
+    second: Demon2_Attack_without_shadow_6
+  - first:
+      213: 5176886106320565547
+    second: Demon2_Attack_without_shadow_7
+  - first:
+      213: 6170994629873892857
+    second: Demon2_Attack_without_shadow_8
+  - first:
+      213: 5945995434844856811
+    second: Demon2_Attack_without_shadow_9
+  - first:
+      213: -3902272355550068000
+    second: Demon2_Attack_without_shadow_10
+  - first:
+      213: -6932910194387889902
+    second: Demon2_Attack_without_shadow_11
+  - first:
+      213: 6714522003398119848
+    second: Demon2_Attack_without_shadow_12
+  - first:
+      213: -3405684177888597987
+    second: Demon2_Attack_without_shadow_13
+  - first:
+      213: -3622338585621874160
+    second: Demon2_Attack_without_shadow_14
+  - first:
+      213: -1692597330514150859
+    second: Demon2_Attack_without_shadow_15
+  - first:
+      213: 2519739879596684209
+    second: Demon2_Attack_without_shadow_16
+  - first:
+      213: 1994882100196220169
+    second: Demon2_Attack_without_shadow_17
+  - first:
+      213: 5467405347820681617
+    second: Demon2_Attack_without_shadow_18
+  - first:
+      213: 8922771832820678274
+    second: Demon2_Attack_without_shadow_19
+  - first:
+      213: 7988960605995982606
+    second: Demon2_Attack_without_shadow_20
+  - first:
+      213: 5177186332746419095
+    second: Demon2_Attack_without_shadow_21
+  - first:
+      213: 4442421993544752410
+    second: Demon2_Attack_without_shadow_22
+  - first:
+      213: 2843290701380642278
+    second: Demon2_Attack_without_shadow_23
+  - first:
+      213: -3243414784806111700
+    second: Demon2_Attack_without_shadow_24
+  - first:
+      213: 6693699774407808050
+    second: Demon2_Attack_without_shadow_25
+  - first:
+      213: -7721138193337559198
+    second: Demon2_Attack_without_shadow_26
+  - first:
+      213: -3419160865254793882
+    second: Demon2_Attack_without_shadow_27
+  - first:
+      213: -1232125213641526466
+    second: Demon2_Attack_without_shadow_28
+  - first:
+      213: -1410985448932576937
+    second: Demon2_Attack_without_shadow_29
+  - first:
+      213: -8055308453456616984
+    second: Demon2_Attack_without_shadow_30
+  - first:
+      213: -6317972286583943648
+    second: Demon2_Attack_without_shadow_31
+  - first:
+      213: 8611810680732726772
+    second: Demon2_Attack_without_shadow_32
+  - first:
+      213: 5316458821277742341
+    second: Demon2_Attack_without_shadow_33
+  - first:
+      213: 3717827440703249804
+    second: Demon2_Attack_without_shadow_34
+  - first:
+      213: -2289053272740930346
+    second: Demon2_Attack_without_shadow_35
+  - first:
+      213: -5144715182234313284
+    second: Demon2_Attack_without_shadow_36
+  - first:
+      213: -5703825745479782969
+    second: Demon2_Attack_without_shadow_37
+  - first:
+      213: 2362444581440049716
+    second: Demon2_Attack_without_shadow_38
+  - first:
+      213: 2591349096850223214
+    second: Demon2_Attack_without_shadow_39
+  - first:
+      213: -2525958377587768702
+    second: Demon2_Attack_without_shadow_40
+  - first:
+      213: -8499290241379205189
+    second: Demon2_Attack_without_shadow_41
+  - first:
+      213: -9216412642229381370
+    second: Demon2_Attack_without_shadow_42
+  - first:
+      213: 554224326437959191
+    second: Demon2_Attack_without_shadow_43
+  - first:
+      213: 8434735494201538978
+    second: Demon2_Attack_without_shadow_44
+  - first:
+      213: -4720580864362385012
+    second: Demon2_Attack_without_shadow_45
+  - first:
+      213: 1632170587082971018
+    second: Demon2_Attack_without_shadow_46
+  - first:
+      213: -897147814571544990
+    second: Demon2_Attack_without_shadow_47
+  - first:
+      213: 5628255467517134868
+    second: Demon2_Attack_without_shadow_48
+  - first:
+      213: 4784027773108657075
+    second: Demon2_Attack_without_shadow_49
+  - first:
+      213: -5941858524036175557
+    second: Demon2_Attack_without_shadow_50
+  - first:
+      213: -6217993315961782261
+    second: Demon2_Attack_without_shadow_51
+  - first:
+      213: -2206383370351065828
+    second: Demon2_Attack_without_shadow_52
+  - first:
+      213: -2615697133401032092
+    second: Demon2_Attack_without_shadow_53
+  - first:
+      213: -1850425761484575126
+    second: Demon2_Attack_without_shadow_54
+  - first:
+      213: -2025361552932304660
+    second: Demon2_Attack_without_shadow_55
+  - first:
+      213: -8150504129417753857
+    second: Demon2_Attack_without_shadow_56
+  - first:
+      213: -7885761605276146435
+    second: Demon2_Attack_without_shadow_57
+  - first:
+      213: 9091557307320331498
+    second: Demon2_Attack_without_shadow_58
+  - first:
+      213: 5637762095901859542
+    second: Demon2_Attack_without_shadow_59
+  - first:
+      213: -5100895053745838556
+    second: Demon2_Attack_without_shadow_60
+  - first:
+      213: 5524827411383384667
+    second: Demon2_Attack_without_shadow_61
+  - first:
+      213: 1750759895198001333
+    second: Demon2_Attack_without_shadow_62
+  - first:
+      213: -5780476343950057662
+    second: Demon2_Attack_without_shadow_63
+  - first:
+      213: 3223336972205089138
+    second: Demon2_Attack_without_shadow_64
+  - first:
+      213: -202559063446917590
+    second: Demon2_Attack_without_shadow_65
+  - first:
+      213: 109781102735159148
+    second: Demon2_Attack_without_shadow_66
+  - first:
+      213: -2908175941315014294
+    second: Demon2_Attack_without_shadow_67
+  - first:
+      213: 5179670233183859354
+    second: Demon2_Attack_without_shadow_68
+  - first:
+      213: 9138827379384708531
+    second: Demon2_Attack_without_shadow_69
+  - first:
+      213: 7828211743268221800
+    second: Demon2_Attack_without_shadow_70
+  - first:
+      213: 7895899779425741331
+    second: Demon2_Attack_without_shadow_71
+  - first:
+      213: 3740722863194559542
+    second: Demon2_Attack_without_shadow_72
+  - first:
+      213: 8899944703164504204
+    second: Demon2_Attack_without_shadow_73
+  - first:
+      213: 4414232946653780659
+    second: Demon2_Attack_without_shadow_74
+  - first:
+      213: 8676357631141758139
+    second: Demon2_Attack_without_shadow_75
+  - first:
+      213: 1553337576459957055
+    second: Demon2_Attack_without_shadow_76
+  - first:
+      213: -1425892542069509512
+    second: Demon2_Attack_without_shadow_77
+  - first:
+      213: -6379518649712706171
+    second: Demon2_Attack_without_shadow_78
+  - first:
+      213: -7328250042789349936
+    second: Demon2_Attack_without_shadow_79
+  - first:
+      213: 495856328375179560
+    second: Demon2_Attack_without_shadow_80
+  - first:
+      213: -6449975680360742752
+    second: Demon2_Attack_without_shadow_81
+  - first:
+      213: -6337422972909174613
+    second: Demon2_Attack_without_shadow_82
+  - first:
+      213: 328975433562756986
+    second: Demon2_Attack_without_shadow_83
+  - first:
+      213: -1682306530983324262
+    second: Demon2_Attack_without_shadow_84
+  - first:
+      213: -2132472956325783735
+    second: Demon2_Attack_without_shadow_85
+  - first:
+      213: -7916812269253714558
+    second: Demon2_Attack_without_shadow_86
+  - first:
+      213: -9037122934227243905
+    second: Demon2_Attack_without_shadow_87
+  - first:
+      213: 4171264405045416213
+    second: Demon2_Attack_without_shadow_88
+  - first:
+      213: -2472494426037384180
+    second: Demon2_Attack_without_shadow_89
+  - first:
+      213: -8419232933706971378
+    second: Demon2_Attack_without_shadow_90
+  - first:
+      213: -7689239931568794743
+    second: Demon2_Attack_without_shadow_91
+  - first:
+      213: 9129943675841466072
+    second: Demon2_Attack_without_shadow_92
+  - first:
+      213: -1048236711482464364
+    second: Demon2_Attack_without_shadow_93
+  - first:
+      213: -7119263272316454573
+    second: Demon2_Attack_without_shadow_94
+  - first:
+      213: 35473616722954100
+    second: Demon2_Attack_without_shadow_95
+  - first:
+      213: 1041894661885569496
+    second: Demon2_Attack_without_shadow_96
+  - first:
+      213: 832551243693387493
+    second: Demon2_Attack_without_shadow_97
+  - first:
+      213: 5720503547044403606
+    second: Demon2_Attack_without_shadow_98
+  - first:
+      213: 1033859184683976144
+    second: Demon2_Attack_without_shadow_99
+  - first:
+      213: -5871610457022529895
+    second: Demon2_Attack_without_shadow_100
+  - first:
+      213: -299781486289331832
+    second: Demon2_Attack_without_shadow_101
+  - first:
+      213: 6546961824431171485
+    second: Demon2_Attack_without_shadow_102
+  - first:
+      213: 8937218605740806058
+    second: Demon2_Attack_without_shadow_103
+  - first:
+      213: -8481747868825125606
+    second: Demon2_Attack_without_shadow_104
+  - first:
+      213: 549205279898478039
+    second: Demon2_Attack_without_shadow_105
+  - first:
+      213: 3579467116522145473
+    second: Demon2_Attack_without_shadow_106
+  - first:
+      213: -6221556288066720966
+    second: Demon2_Attack_without_shadow_107
+  - first:
+      213: 949998531599539511
+    second: Demon2_Attack_without_shadow_108
+  - first:
+      213: -4623228379311834111
+    second: Demon2_Attack_without_shadow_109
+  - first:
+      213: 1739834914363712082
+    second: Demon2_Attack_without_shadow_110
+  - first:
+      213: 1249892086517685316
+    second: Demon2_Attack_without_shadow_111
+  - first:
+      213: 3256945661604610445
+    second: Demon2_Attack_without_shadow_112
+  - first:
+      213: -1981812187871868084
+    second: Demon2_Attack_without_shadow_113
+  - first:
+      213: -563379110346640668
+    second: Demon2_Attack_without_shadow_114
+  - first:
+      213: 7274314183495288133
+    second: Demon2_Attack_without_shadow_115
+  - first:
+      213: 8531717114820350115
+    second: Demon2_Attack_without_shadow_116
+  - first:
+      213: -6353386079735388441
+    second: Demon2_Attack_without_shadow_117
+  - first:
+      213: 2297915470334647333
+    second: Demon2_Attack_without_shadow_118
+  - first:
+      213: -2856636665857736867
+    second: Demon2_Attack_without_shadow_119
+  - first:
+      213: 7110626765091762364
+    second: Demon2_Attack_without_shadow_120
+  - first:
+      213: 5604054757037236546
+    second: Demon2_Attack_without_shadow_121
+  - first:
+      213: 1270564869114407181
+    second: Demon2_Attack_without_shadow_122
+  - first:
+      213: -22927845739064963
+    second: Demon2_Attack_without_shadow_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049a6e03bfe2b2190800000000000000
+      internalID: -7986237857819350720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c70ba423246fdc0800000000000000
+      internalID: -3605621667894625222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea2bc240d1776ea0800000000000000
+      internalID: -5879605649221145882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5359727ec43224480800000000000000
+      internalID: -8916525499037543115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f398f14f35af360800000000000000
+      internalID: 7204162861898743681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b2a7fd905030ff0800000000000000
+      internalID: -71207629145625753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6da409a955de4020800000000000000
+      internalID: 2328032638461586799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2574e14c7ef7d740800000000000000
+      internalID: 5176886106320565547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdf978abe6c3a550800000000000000
+      internalID: 6170994629873892857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1a502485b648250800000000000000
+      internalID: 5945995434844856811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e28c9eb7f758d9c0800000000000000
+      internalID: -3902272355550068000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21153db09ea59cf90800000000000000
+      internalID: -6932910194387889902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1d611ef26ce2d50800000000000000
+      internalID: 6714522003398119848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1828c7c8449cb0d0800000000000000
+      internalID: -3405684177888597987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a31d39f3edabdc0800000000000000
+      internalID: -3622338585621874160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53afde612bfa288e0800000000000000
+      internalID: -1692597330514150859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3feb1021ae7f220800000000000000
+      internalID: 2519739879596684209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d1bf663be3fab10800000000000000
+      internalID: 1994882100196220169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1993cef323020eb40800000000000000
+      internalID: 5467405347820681617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e332305bd04db70800000000000000
+      internalID: 8922771832820678274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fdaf4085d7ede60800000000000000
+      internalID: 7988960605995982606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8b5b2a8f09d740800000000000000
+      internalID: 5177186332746419095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d1e932447a6ad30800000000000000
+      internalID: 4442421993544752410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5e6f814d5657720800000000000000
+      internalID: 2843290701380642278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26b16400731df2d0800000000000000
+      internalID: -3243414784806111700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23490b6ea7cc4ec50800000000000000
+      internalID: 6693699774407808050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267d964b8b109d490800000000000000
+      internalID: -7721138193337559198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d129cfe43bc80d0800000000000000
+      internalID: -3419160865254793882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33381275ac96eee0800000000000000
+      internalID: -1232125213641526466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751f02db53c2b6ce0800000000000000
+      internalID: -1410985448932576937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e16483f3abc53090800000000000000
+      internalID: -8055308453456616984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ec66dedad0258a0800000000000000
+      internalID: -6317972286583943648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f53df1df2c438770800000000000000
+      internalID: 8611810680732726772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5057041512bd7c940800000000000000
+      internalID: 5316458821277742341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d11530c50689330800000000000000
+      internalID: 3717827440703249804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcd4562d26ab30e0800000000000000
+      internalID: -2289053272740930346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd5d54bccc4a98b0800000000000000
+      internalID: -5144715182234313284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd23f364b0f7d0b0800000000000000
+      internalID: -5703825745479782969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432d74e74d619c020800000000000000
+      internalID: 2362444581440049716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Attack_without_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6079c6264256f320800000000000000
+      internalID: 2591349096850223214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1a318bb670ce94f5d8af688bb10e84bd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Demon2_Attack_without_shadow_0: -7986237857819350720
+      Demon2_Attack_without_shadow_1: -3605621667894625222
+      Demon2_Attack_without_shadow_10: -3902272355550068000
+      Demon2_Attack_without_shadow_11: -6932910194387889902
+      Demon2_Attack_without_shadow_12: 6714522003398119848
+      Demon2_Attack_without_shadow_13: -3405684177888597987
+      Demon2_Attack_without_shadow_14: -3622338585621874160
+      Demon2_Attack_without_shadow_15: -1692597330514150859
+      Demon2_Attack_without_shadow_16: 2519739879596684209
+      Demon2_Attack_without_shadow_17: 1994882100196220169
+      Demon2_Attack_without_shadow_18: 5467405347820681617
+      Demon2_Attack_without_shadow_19: 8922771832820678274
+      Demon2_Attack_without_shadow_2: -5879605649221145882
+      Demon2_Attack_without_shadow_20: 7988960605995982606
+      Demon2_Attack_without_shadow_21: 5177186332746419095
+      Demon2_Attack_without_shadow_22: 4442421993544752410
+      Demon2_Attack_without_shadow_23: 2843290701380642278
+      Demon2_Attack_without_shadow_24: -3243414784806111700
+      Demon2_Attack_without_shadow_25: 6693699774407808050
+      Demon2_Attack_without_shadow_26: -7721138193337559198
+      Demon2_Attack_without_shadow_27: -3419160865254793882
+      Demon2_Attack_without_shadow_28: -1232125213641526466
+      Demon2_Attack_without_shadow_29: -1410985448932576937
+      Demon2_Attack_without_shadow_3: -8916525499037543115
+      Demon2_Attack_without_shadow_30: -8055308453456616984
+      Demon2_Attack_without_shadow_31: -6317972286583943648
+      Demon2_Attack_without_shadow_32: 8611810680732726772
+      Demon2_Attack_without_shadow_33: 5316458821277742341
+      Demon2_Attack_without_shadow_34: 3717827440703249804
+      Demon2_Attack_without_shadow_35: -2289053272740930346
+      Demon2_Attack_without_shadow_36: -5144715182234313284
+      Demon2_Attack_without_shadow_37: -5703825745479782969
+      Demon2_Attack_without_shadow_38: 2362444581440049716
+      Demon2_Attack_without_shadow_39: 2591349096850223214
+      Demon2_Attack_without_shadow_4: 7204162861898743681
+      Demon2_Attack_without_shadow_5: -71207629145625753
+      Demon2_Attack_without_shadow_6: 2328032638461586799
+      Demon2_Attack_without_shadow_7: 5176886106320565547
+      Demon2_Attack_without_shadow_8: 6170994629873892857
+      Demon2_Attack_without_shadow_9: 5945995434844856811
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

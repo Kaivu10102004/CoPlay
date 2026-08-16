@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"E:\\\\COPLAY\\\\Nexus\" -Directory)",
+      "Bash(Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"E:\\\\COPLAY\\\\Nexus\" | Where-Object {$_.PSIsContainer} | Select-Object Name)"
+    ]
+  }
+}

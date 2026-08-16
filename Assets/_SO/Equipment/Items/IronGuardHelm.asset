@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc7f4f89150e13f4d92da78dcb0dbe5b, type: 3}
+  m_Name: IronGuardHelm
+  m_EditorClassIdentifier: 
+  itemId: IronGuardHelm
+  displayName: Iron Guard Helm
+  slotType: 1
+  statModifierSet: {fileID: 11400000, guid: d0ef5893eacb0c970b808cd681b335e9, type: 2}
+  visualSprite: {fileID: 21300000, guid: a0905b078a9714499bd0548aab39325e, type: 3}

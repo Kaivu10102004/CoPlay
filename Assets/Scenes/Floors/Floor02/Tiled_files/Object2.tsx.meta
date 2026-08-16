@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8340bf75445654c6f9a496276a3d90c0
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: cc34d0f3dc257a442819830b408c5322, type: 3}
+  importerVersion: 23
+  pixelsPerUnit: 16
+  edgesPerEllipse: 16
+  numberOfObjectsImported: 4136
+  colliderType: 0

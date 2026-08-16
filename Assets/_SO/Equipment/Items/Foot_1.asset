@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc7f4f89150e13f4d92da78dcb0dbe5b, type: 3}
+  m_Name: Foot_1
+  m_EditorClassIdentifier: 
+  itemId: Foot_1
+  displayName: Apollo Radiant Sandals
+  slotType: 0
+  statModifierSet: {fileID: 11400000, guid: 63b9104ff75460c40aeeb06a33199ba4, type: 2}
+  iconSprite: {fileID: 0}
+  visualSprite: {fileID: 21300000, guid: a1f4baba7bd5b474cb8f4814bc8e7171, type: 3}
+  spumVisual:
+    slot: 0
+    resourcesPath: SPUM/SPUM_Sprites/ItemsRaw/3_Pant/ApolloRadiantSandals

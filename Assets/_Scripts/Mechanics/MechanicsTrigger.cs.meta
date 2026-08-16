@@ -1,0 +1,51 @@
+fileFormatVersion: 2
+guid: 09626372a0fa8bc43be87dcf792d6534
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mudPool: {fileID: 5024316627986508129, guid: 51e6ef57fc4f18240a626930e11161fe, type: 3}
+  - BombSlow: {fileID: 5023372629789012704, guid: 902be71928d586a41bb3f1636076aed2, type: 3}
+  - smallPotion: {fileID: 8357157988794379455, guid: e39493de122e3084f8f441157fc64222, type: 3}
+  - Spring: {fileID: 6365200671103233626, guid: b06121c01f37156478db87a9fccdc9be, type: 3}
+  - SlowHammer: {instanceID: 0}
+  - lightFlicker: {fileID: 6609655503844666735, guid: c6efad2850a939c4283eeeb1cfa5b6e1, type: 3}
+  - lightFlickerer: {fileID: 6397467819484286343, guid: 50b4be63b9bceb944a3a78824ff93705, type: 3}
+  - horn: {fileID: 2100262360421089525, guid: fb003e1f64128c6488db402028a530e5, type: 3}
+  - slimeCookie: {fileID: -1428997157694756715, guid: a19d173074a6c454f8e9bbcc45ee6700, type: 3}
+  - saltWater: {fileID: 399882922338244630, guid: 3dfa9a6b216ebd14c8a5054cbb34f128, type: 3}
+  - quickSand: {fileID: 7045531156450148450, guid: efbce5b835b5dbc48aea92145a0ef94e, type: 3}
+  - jingleBell: {instanceID: 0}
+  - Meteor: {fileID: 8679608078980941292, guid: 7cc92631de49fc748b90345e6c580070, type: 3}
+  - levelingTalisman: {fileID: 1822797950710020591, guid: 10fb37a3988381c469d34f94e0e95cfd, type: 3}
+  - ragePotion: {fileID: -8536568631469650152, guid: 6a1d48ea17bea5b4e899a0462f96db71, type: 3}
+  - SpeedyBoot: {instanceID: 0}
+  - sauceBomb: {fileID: 2829507185679173856, guid: d0ea8549135b56d48bf6c4966cba28a8, type: 3}
+  - slowTime: {instanceID: 0}
+  - slimeBait: {instanceID: 0}
+  - slimeSword: {instanceID: 0}
+  - forstWand: {instanceID: 0}
+  - reviveTalisman: {instanceID: 0}
+  - rainSlime: {instanceID: 0}
+  - immortalPotion: {instanceID: 0}
+  - soulSuckingSword: {instanceID: 0}
+  - ancientBook: {instanceID: 0}
+  - goliathArmor: {instanceID: 0}
+  - slimeCall: {instanceID: 0}
+  - divineWand: {instanceID: 0}
+  - slime: {fileID: 2041141581564194494, guid: dd72f8aab2a5e7b4e921ec1664af177d, type: 3}
+  - EliteSlime: {fileID: 2041141581564194494, guid: aa2ca25f0aa14328afbbbf3f41824c89, type: 3}
+  - poisonSlime: {instanceID: 0}
+  - SplitSlime: {instanceID: 0}
+  - KnockbackSlime: {instanceID: 0}
+  - ExplosiveSlime: {instanceID: 0}
+  - kingSlime: {fileID: 2041141581564194494, guid: 174ef2366bf544809b572659f4dc72bb, type: 3}
+  - fireSlime: {instanceID: 0}
+  - SummoningEffect: {fileID: 8931104335286729057, guid: bb9a64f7df9dc4d4aa5938f53e3ce2e6, type: 3}
+  - SlimeDieEffect: {fileID: 8813979716979246122, guid: 21c3f27d22cceea439f80a888acd6a50, type: 3}
+  - particlePrefab: {fileID: 169487284820128416, guid: 9f6074e56b1f9384a9a84861ad6323ef, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

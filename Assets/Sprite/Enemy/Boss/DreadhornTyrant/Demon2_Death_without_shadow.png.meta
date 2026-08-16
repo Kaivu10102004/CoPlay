@@ -1,0 +1,1526 @@
+fileFormatVersion: 2
+guid: 0b0bd929afb174ae1b043d398c60bd07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2262352029922315069
+    second: Demon2_Death_without_shadow_0
+  - first:
+      213: 3143797078994416701
+    second: Demon2_Death_without_shadow_1
+  - first:
+      213: -7761930266904883279
+    second: Demon2_Death_without_shadow_2
+  - first:
+      213: -6635223831520864511
+    second: Demon2_Death_without_shadow_3
+  - first:
+      213: -4407942431620842880
+    second: Demon2_Death_without_shadow_4
+  - first:
+      213: -5912119456073467145
+    second: Demon2_Death_without_shadow_5
+  - first:
+      213: -8488683631061029054
+    second: Demon2_Death_without_shadow_6
+  - first:
+      213: 3671277130811626088
+    second: Demon2_Death_without_shadow_7
+  - first:
+      213: -8595496972705529067
+    second: Demon2_Death_without_shadow_8
+  - first:
+      213: 6325049770621026782
+    second: Demon2_Death_without_shadow_9
+  - first:
+      213: 1400706724108701794
+    second: Demon2_Death_without_shadow_10
+  - first:
+      213: 3387487529473442756
+    second: Demon2_Death_without_shadow_11
+  - first:
+      213: 3639211459915829172
+    second: Demon2_Death_without_shadow_12
+  - first:
+      213: 1497086304986033575
+    second: Demon2_Death_without_shadow_13
+  - first:
+      213: -1105127837991322052
+    second: Demon2_Death_without_shadow_14
+  - first:
+      213: 4555677318446233609
+    second: Demon2_Death_without_shadow_15
+  - first:
+      213: 1785948662999547074
+    second: Demon2_Death_without_shadow_16
+  - first:
+      213: -8448005624988751740
+    second: Demon2_Death_without_shadow_17
+  - first:
+      213: -5888226227868895640
+    second: Demon2_Death_without_shadow_18
+  - first:
+      213: 810568670677817896
+    second: Demon2_Death_without_shadow_19
+  - first:
+      213: 2388955521193490121
+    second: Demon2_Death_without_shadow_20
+  - first:
+      213: -1040941038565520180
+    second: Demon2_Death_without_shadow_21
+  - first:
+      213: -7384980937533337116
+    second: Demon2_Death_without_shadow_22
+  - first:
+      213: 8770333054952739500
+    second: Demon2_Death_without_shadow_23
+  - first:
+      213: 2672026892948335807
+    second: Demon2_Death_without_shadow_24
+  - first:
+      213: -309659895725814487
+    second: Demon2_Death_without_shadow_25
+  - first:
+      213: 3760758610914530579
+    second: Demon2_Death_without_shadow_26
+  - first:
+      213: -9171896552749923941
+    second: Demon2_Death_without_shadow_27
+  - first:
+      213: -207900399512476868
+    second: Demon2_Death_without_shadow_28
+  - first:
+      213: -4045386846318336391
+    second: Demon2_Death_without_shadow_29
+  - first:
+      213: -3894571698451348887
+    second: Demon2_Death_without_shadow_30
+  - first:
+      213: -4629378025192650632
+    second: Demon2_Death_without_shadow_31
+  - first:
+      213: 1433241889595353843
+    second: Demon2_Death_without_shadow_32
+  - first:
+      213: -5018276141453712314
+    second: Demon2_Death_without_shadow_33
+  - first:
+      213: -7220561206425983573
+    second: Demon2_Death_without_shadow_34
+  - first:
+      213: 6979076364193354181
+    second: Demon2_Death_without_shadow_35
+  - first:
+      213: -6913428047508574347
+    second: Demon2_Death_without_shadow_36
+  - first:
+      213: -7339251488757593471
+    second: Demon2_Death_without_shadow_37
+  - first:
+      213: 5952509604880396129
+    second: Demon2_Death_without_shadow_38
+  - first:
+      213: -3405977791570694413
+    second: Demon2_Death_without_shadow_39
+  - first:
+      213: -2198788604453761123
+    second: Demon2_Death_without_shadow_40
+  - first:
+      213: -7650472230141365358
+    second: Demon2_Death_without_shadow_41
+  - first:
+      213: 3583518156636075901
+    second: Demon2_Death_without_shadow_42
+  - first:
+      213: -3509323875688669879
+    second: Demon2_Death_without_shadow_43
+  - first:
+      213: -5583189826554622319
+    second: Demon2_Death_without_shadow_44
+  - first:
+      213: 4628251093082137682
+    second: Demon2_Death_without_shadow_45
+  - first:
+      213: 7915295056716545951
+    second: Demon2_Death_without_shadow_46
+  - first:
+      213: -6410472837696547787
+    second: Demon2_Death_without_shadow_47
+  - first:
+      213: 7814114995151176691
+    second: Demon2_Death_without_shadow_48
+  - first:
+      213: 4258296077498103861
+    second: Demon2_Death_without_shadow_49
+  - first:
+      213: -2529777375096259834
+    second: Demon2_Death_without_shadow_50
+  - first:
+      213: -6649892201236101105
+    second: Demon2_Death_without_shadow_51
+  - first:
+      213: 2755521020998182255
+    second: Demon2_Death_without_shadow_52
+  - first:
+      213: -7503775711160145920
+    second: Demon2_Death_without_shadow_53
+  - first:
+      213: 8094568942452714264
+    second: Demon2_Death_without_shadow_54
+  - first:
+      213: 2463760238018959036
+    second: Demon2_Death_without_shadow_55
+  - first:
+      213: -2881915198676764284
+    second: Demon2_Death_without_shadow_56
+  - first:
+      213: 4074104996997214933
+    second: Demon2_Death_without_shadow_57
+  - first:
+      213: 3922169685527334850
+    second: Demon2_Death_without_shadow_58
+  - first:
+      213: 5943199684719519409
+    second: Demon2_Death_without_shadow_59
+  - first:
+      213: 4829407911296433936
+    second: Demon2_Death_without_shadow_60
+  - first:
+      213: 7663756089694549731
+    second: Demon2_Death_without_shadow_61
+  - first:
+      213: 4045106650729862705
+    second: Demon2_Death_without_shadow_62
+  - first:
+      213: 5132476156009616836
+    second: Demon2_Death_without_shadow_63
+  - first:
+      213: 2767032295207810966
+    second: Demon2_Death_without_shadow_64
+  - first:
+      213: -7158209573680808288
+    second: Demon2_Death_without_shadow_65
+  - first:
+      213: 836252811061071887
+    second: Demon2_Death_without_shadow_66
+  - first:
+      213: -5467172758727345595
+    second: Demon2_Death_without_shadow_67
+  - first:
+      213: -573485973434248792
+    second: Demon2_Death_without_shadow_68
+  - first:
+      213: -5347048549311752522
+    second: Demon2_Death_without_shadow_69
+  - first:
+      213: 4596350036085323778
+    second: Demon2_Death_without_shadow_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b476c4f2d756f10800000000000000
+      internalID: 2262352029922315069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d347f5b69c201ab20800000000000000
+      internalID: 3143797078994416701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf08c5fb85184490800000000000000
+      internalID: -7761930266904883279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1071ef48413fae3a0800000000000000
+      internalID: -6635223831520864511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a3ed476b7d3d2c0800000000000000
+      internalID: -4407942431620842880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fab01fadaee3fda0800000000000000
+      internalID: -5912119456073467145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f2fe76633223a80800000000000000
+      internalID: -8488683631061029054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862da06691ff2f230800000000000000
+      internalID: 3671277130811626088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51301f15b09a6b880800000000000000
+      internalID: -8595496972705529067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1488c314717c750800000000000000
+      internalID: 6325049770621026782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2601005285f407310800000000000000
+      internalID: 1400706724108701794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3845bd5f5c20f20800000000000000
+      internalID: 3387487529473442756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf40da9a83118230800000000000000
+      internalID: 3639211459915829172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad6bceff08b6c410800000000000000
+      internalID: 1497086304986033575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eb129261cc9a0f0800000000000000
+      internalID: -1105127837991322052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908ba455264093f30800000000000000
+      internalID: 4555677318446233609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccfb2db8d6f8c810800000000000000
+      internalID: 1785948662999547074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4882b0eb4a7a2ca80800000000000000
+      internalID: -8448005624988751740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8667cb26171d84ea0800000000000000
+      internalID: -5888226227868895640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82adfc159e7bf3b00800000000000000
+      internalID: 810568670677817896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c632f8a366472120800000000000000
+      internalID: 2388955521193490121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc0d2cf3a5dd81f0800000000000000
+      internalID: -1040941038565520180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e15b41f6f6438990800000000000000
+      internalID: -7384980937533337116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2135e327b76b970800000000000000
+      internalID: 8770333054952739500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbce9785d42f41520800000000000000
+      internalID: 2672026892948335807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d041a27fdd3bbf0800000000000000
+      internalID: -309659895725814487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3155d810806e03430800000000000000
+      internalID: 3760758610914530579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9106b81ea0e6b080800000000000000
+      internalID: -9171896552749923941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33a56a20b36d1df0800000000000000
+      internalID: -207900399512476868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976682eb816ebd7c0800000000000000
+      internalID: -4045386846318336391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9628481bca3b3f9c0800000000000000
+      internalID: -3894571698451348887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878846da63521cfb0800000000000000
+      internalID: -4629378025192650632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa6a8aa7e5e3e310800000000000000
+      internalID: 1433241889595353843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64465d3ff608b5ab0800000000000000
+      internalID: -5018276141453712314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba56304c6d96bcb90800000000000000
+      internalID: -7220561206425983573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1d11cf9f8aad060800000000000000
+      internalID: 6979076364193354181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f6708d1d19e00a0800000000000000
+      internalID: -6913428047508574347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ac85fe7adb52a90800000000000000
+      internalID: -7339251488757593471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f2ff8a2ff8b9250800000000000000
+      internalID: 5952509604880396129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe2f848e398bb0d0800000000000000
+      internalID: -3405977791570694413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f4b57f9655c71e0800000000000000
+      internalID: -2198788604453761123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293fe666a0014d590800000000000000
+      internalID: -7650472230141365358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77b474f6c63bb130800000000000000
+      internalID: 3583518156636075901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d97cb37806c4fc0800000000000000
+      internalID: -3509323875688669879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e03aa0f668482b0800000000000000
+      internalID: -5583189826554622319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254697ef8d9da3040800000000000000
+      internalID: 4628251093082137682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fbef3cae6c8dd60800000000000000
+      internalID: 7915295056716545951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5349ec21bec6907a0800000000000000
+      internalID: -6410472837696547787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f30a08ef20517c60800000000000000
+      internalID: 7814114995151176691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538b6b798b1881b30800000000000000
+      internalID: 4258296077498103861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b319471ec64ecd0800000000000000
+      internalID: -2529777375096259834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Demon2_Death_without_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f088eae8646d6b3a0800000000000000
+      internalID: -6649892201236101105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 41fe6d09a3699445fbd5054d5af5c036
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Demon2_Death_without_shadow_0: 2262352029922315069
+      Demon2_Death_without_shadow_1: 3143797078994416701
+      Demon2_Death_without_shadow_10: 1400706724108701794
+      Demon2_Death_without_shadow_11: 3387487529473442756
+      Demon2_Death_without_shadow_12: 3639211459915829172
+      Demon2_Death_without_shadow_13: 1497086304986033575
+      Demon2_Death_without_shadow_14: -1105127837991322052
+      Demon2_Death_without_shadow_15: 4555677318446233609
+      Demon2_Death_without_shadow_16: 1785948662999547074
+      Demon2_Death_without_shadow_17: -8448005624988751740
+      Demon2_Death_without_shadow_18: -5888226227868895640
+      Demon2_Death_without_shadow_19: 810568670677817896
+      Demon2_Death_without_shadow_2: -7761930266904883279
+      Demon2_Death_without_shadow_20: 2388955521193490121
+      Demon2_Death_without_shadow_21: -1040941038565520180
+      Demon2_Death_without_shadow_22: -7384980937533337116
+      Demon2_Death_without_shadow_23: 8770333054952739500
+      Demon2_Death_without_shadow_24: 2672026892948335807
+      Demon2_Death_without_shadow_25: -309659895725814487
+      Demon2_Death_without_shadow_26: 3760758610914530579
+      Demon2_Death_without_shadow_27: -9171896552749923941
+      Demon2_Death_without_shadow_28: -207900399512476868
+      Demon2_Death_without_shadow_29: -4045386846318336391
+      Demon2_Death_without_shadow_3: -6635223831520864511
+      Demon2_Death_without_shadow_30: -3894571698451348887
+      Demon2_Death_without_shadow_31: -4629378025192650632
+      Demon2_Death_without_shadow_32: 1433241889595353843
+      Demon2_Death_without_shadow_33: -5018276141453712314
+      Demon2_Death_without_shadow_34: -7220561206425983573
+      Demon2_Death_without_shadow_35: 6979076364193354181
+      Demon2_Death_without_shadow_36: -6913428047508574347
+      Demon2_Death_without_shadow_37: -7339251488757593471
+      Demon2_Death_without_shadow_38: 5952509604880396129
+      Demon2_Death_without_shadow_39: -3405977791570694413
+      Demon2_Death_without_shadow_4: -4407942431620842880
+      Demon2_Death_without_shadow_40: -2198788604453761123
+      Demon2_Death_without_shadow_41: -7650472230141365358
+      Demon2_Death_without_shadow_42: 3583518156636075901
+      Demon2_Death_without_shadow_43: -3509323875688669879
+      Demon2_Death_without_shadow_44: -5583189826554622319
+      Demon2_Death_without_shadow_45: 4628251093082137682
+      Demon2_Death_without_shadow_46: 7915295056716545951
+      Demon2_Death_without_shadow_47: -6410472837696547787
+      Demon2_Death_without_shadow_48: 7814114995151176691
+      Demon2_Death_without_shadow_49: 4258296077498103861
+      Demon2_Death_without_shadow_5: -5912119456073467145
+      Demon2_Death_without_shadow_50: -2529777375096259834
+      Demon2_Death_without_shadow_51: -6649892201236101105
+      Demon2_Death_without_shadow_6: -8488683631061029054
+      Demon2_Death_without_shadow_7: 3671277130811626088
+      Demon2_Death_without_shadow_8: -8595496972705529067
+      Demon2_Death_without_shadow_9: 6325049770621026782
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

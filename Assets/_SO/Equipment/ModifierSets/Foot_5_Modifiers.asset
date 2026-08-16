@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7da166ff4eafe97409a1002fda1eabcb, type: 3}
+  m_Name: Foot_5_Modifiers
+  m_EditorClassIdentifier: 
+  modifiers:
+  - statType: 0
+    value: 40
+    modifierType: 0
+    order: 0
+  - statType: 2
+    value: 10
+    modifierType: 0
+    order: 0
+  - statType: 4
+    value: 0.19999999
+    modifierType: 1
+    order: 0
+  - statType: 5
+    value: 0.049999997
+    modifierType: 1
+    order: 0
